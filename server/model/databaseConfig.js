@@ -21,7 +21,7 @@ var dbconnect = {
       host: "localhost",
       // host: "sp-movies-fcp-database.0x1bc0zqplfq.ap-southeast-1.rds.amazonaws.com", // Resource is already decommisioned - not in use anymore as of 24/08/2023
       user: "root", // Change to your specific MySQL workbench username for it to work locally
-      password: "qwerty123", // Change to your specific MYSQL workbench password for it to work locally (NOT ACTUAL PW, just a DEMO PW - see notes above for more info!)
+      password: "root", // Change to your specific MYSQL workbench password for it to work locally (NOT ACTUAL PW, just a DEMO PW - see notes above for more info!)
       database: "bdd_assignment",
     });
     return conn;
